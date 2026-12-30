@@ -15,16 +15,6 @@ export const experience = [
     ],
   },
   {
-    role: 'CZ Ingot Growing Operator',
-    org: 'SEH America',
-    location: 'Vancouver, WA',
-    dates: 'Nov 2023 – May 2024',
-    points: [
-      'Operated and troubleshot high-temperature vacuum furnaces used in the silicon crystal growth process.',
-      'Conducted equipment inspections, logged critical data, and maintained system functionality.',
-    ],
-  },
-  {
     role: 'Manufacturing Engineer Intern',
     org: 'Pacific Stainless Products',
     location: 'St. Helens, OR',
@@ -41,7 +31,7 @@ export const education = [
     degree: 'B.S., Mechanical Engineering',
     school: 'Washington State University',
     location: 'Vancouver, WA',
-    dates: 'May 2025',
+    dates: 'May 2024',
     detail:
       'Thermal Design, Heat Transfer, Mechanics of Materials, Manufacturing of Polymer Composites, Machine Design, Sensor Technology, Aerodynamics',
   },
